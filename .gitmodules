@@ -19,3 +19,6 @@
 [submodule "aoc2015"]
 	path = aoc2015
 	url = git@github.com:aaronaskew/aoc2015.git
+[submodule "aoc2016"]
+	path = aoc2016
+	url = git@github.com:aaronaskew/aoc2016.git
