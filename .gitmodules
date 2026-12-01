@@ -1,0 +1,21 @@
+[submodule "aoc2019"]
+	path = aoc2019
+	url = git@github.com:aaronaskew/aoc2019.git
+[submodule "aoc2022"]
+	path = aoc2022
+	url = git@github.com:aaronaskew/aoc2022.git
+[submodule "aoc2023"]
+	path = aoc2023
+	url = git@github.com:aaronaskew/aoc2023.git
+[submodule "aoc2024"]
+	path = aoc2024
+	url = git@github.com:aaronaskew/aoc2024.git
+[submodule "aoc2025"]
+	path = aoc2025
+	url = git@github.com:aaronaskew/aoc2025.git
+[submodule "aoc2026"]
+	path = aoc2026
+	url = git@github.com:aaronaskew/aoc2026.git
+[submodule "aoc2015"]
+	path = aoc2015
+	url = git@github.com:aaronaskew/aoc2015.git
